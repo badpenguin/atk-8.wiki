@@ -7,8 +7,8 @@ I'm applying patches from my old patched atk v7 here.
 ### Config
 
 I suggest you to add:
-`$config_recordlist_onclick = true;`
-`$config_lose_changes_warning = true;`
+    $config_recordlist_onclick = true;
+    $config_lose_changes_warning = true;
 
 ### FieldSet
 
