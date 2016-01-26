@@ -4,7 +4,7 @@ I'm applying patches from my old patched atk v7 here.
 
 ## Migration from v7
 
-### config
+### Config
 
 I suggest you to add:
 `$config_recordlist_onclick = true;`
