@@ -12,7 +12,7 @@ I suggest you to add:
 
 ### FieldSet
 
-The fieldset has been changed, in v7 you write:
+The fieldset has been changed, in v7 you wrote:
 `$this->addFieldSet('task_status','[task_priority_id.label] [task_priority_id.field]', AF_HIDE_LIST  );`
 
 In v8 just use the field as template:
