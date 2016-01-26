@@ -7,15 +7,18 @@ I'm applying patches from my old patched atk v7 here.
 ### Config
 
 I suggest you to add:
-     $config_recordlist_onclick = true;
-     $config_lose_changes_warning = true;
+
+      $config_recordlist_onclick = true;
+      $config_lose_changes_warning = true;
 
 ### FieldSet
 
 The fieldset has been changed, in v7 you wrote:
-`$this->addFieldSet('task_status','[task_priority_id.label] [task_priority_id.field]', AF_HIDE_LIST  );`
+
+    $this->addFieldSet('task_status','[task_priority_id.label] [task_priority_id.field]', AF_HIDE_LIST  );
 
 In v8 just use the field as template:
-`$this->addFieldSet('task_status','[task_priority_id]', AF_HIDE_LIST  );`
+
+    $this->addFieldSet('task_status','[task_priority_id]', AF_HIDE_LIST  );
 
 To remove the label add the AF_NO_LABEL attribute to the task_priority_id field.
