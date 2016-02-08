@@ -1,6 +1,8 @@
 This is the fork of sintattica's atk v8.
 
-I'm applying patches from my old patched atk v7 here.
+The branch "**master**" contains atk8 with my patches applied from my own atk repo.
+
+The branch "**atk-7**" contains the atk7 from https://github.com/atkphpframework/atk with my patches applied from my owk atk repo.
 
 ## Migration from v7
 
